@@ -751,8 +751,8 @@ packages:
     peerDependencies:
       cytoscape: ^3.2.0
 
-  cytoscape@3.35.0:
-    resolution: {integrity: sha512-sMvBIXiGMnhkCaWz2R06FwF/27MNlS+Tqvi17foO9UhnUg3XGZccKjxsvEqQFAQYMSSZmN5SxYzUYlQ0DOJJ3g==}
+  cytoscape@3.35.1:
+    resolution: {integrity: sha512-Eq7vF+RzjDVmUrfm/FpgVHHhnHKEjHLhbLlvbLfsUnDYgQHZ3WoQzMUWPz5F5OCDSBmoobMmL5xGqvrPOmzcAg==}
     engines: {node: '>=0.10'}
 
   d3-array@2.12.1:
@@ -1877,17 +1877,17 @@ snapshots:
 
   css-what@6.2.2: {}
 
-  cytoscape-cose-bilkent@4.1.0(cytoscape@3.35.0):
+  cytoscape-cose-bilkent@4.1.0(cytoscape@3.35.1):
     dependencies:
       cose-base: 1.0.3
-      cytoscape: 3.35.0
+      cytoscape: 3.35.1
 
-  cytoscape-fcose@2.2.0(cytoscape@3.35.0):
+  cytoscape-fcose@2.2.0(cytoscape@3.35.1):
     dependencies:
       cose-base: 2.2.0
-      cytoscape: 3.35.0
+      cytoscape: 3.35.1
 
-  cytoscape@3.35.0: {}
+  cytoscape@3.35.1: {}
 
   d3-array@2.12.1:
     dependencies:
@@ -2290,9 +2290,9 @@ snapshots:
       '@types/d3': 7.4.3
       '@upsetjs/venn.js': 2.0.0
       chevrotain: 13.2.0
-      cytoscape: 3.35.0
-      cytoscape-cose-bilkent: 4.1.0(cytoscape@3.35.0)
-      cytoscape-fcose: 2.2.0(cytoscape@3.35.0)
+      cytoscape: 3.35.1
+      cytoscape-cose-bilkent: 4.1.0(cytoscape@3.35.1)
+      cytoscape-fcose: 2.2.0(cytoscape@3.35.1)
       d3: 7.9.2
       d3-sankey: 0.12.3
       dagre-d3-es: 7.0.14
