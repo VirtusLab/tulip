@@ -44,7 +44,7 @@ importers:
         version: 11.12.0
       node-html-parser:
         specifier: ^9.0.1
-        version: 9.0.20
+        version: 9.0.21
       tsx:
         specifier: ^4.23.12
         version: 4.23.16
@@ -1151,8 +1151,8 @@ packages:
     cpu: [x64, arm64]
     os: [win32]
 
-  node-html-parser@9.0.20:
-    resolution: {integrity: sha512-onYQmUhGIfgfHyP3PSNg4ButHyiOlSXGQraAPpP/FP0VSgfq/3oQfNkdZCLe5Ssbn3cfX0ejtZ6a7lxIlDsr4A==}
+  node-html-parser@9.0.21:
+    resolution: {integrity: sha512-HGMYwG8mb3+mbib2YfiaT3FK2ODqvMpEtWj8X5LqsFZkOPKfSitcgS7+txVALR4lGu8LMtU1jWUP++kTOoGalw==}
 
   nth-check@3.0.1:
     resolution: {integrity: sha512-GX0gsdbGVCgnRgbeGaubfjpBXyYRWOOCVeYh08bSQvDZqxz5ndXs1OTfAt/h36G1xvI94YIspsI0sVFqAV9+RQ==}
@@ -2312,7 +2312,7 @@ snapshots:
   napi-windows-process-start-time@0.1.0:
     optional: true
 
-  node-html-parser@9.0.20:
+  node-html-parser@9.0.21:
     dependencies:
       css-select: 7.0.0
       entities: 8.1.0
