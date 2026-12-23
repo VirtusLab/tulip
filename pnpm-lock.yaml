@@ -1247,8 +1247,8 @@ packages:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
 
-  tldts-core@7.6.8:
-    resolution: {integrity: sha512-CChhaCa8RBvOIB7nSEntIWHyh9OBUr0ZrrBEDRhBf8BqCeXqzZcDQMEArtwdMRPrgWNXNMburI7RbkPnrcaKQg==}
+  tldts-core@7.6.10:
+    resolution: {integrity: sha512-vzgx1/xfJPXPeq9CsQn1iWvAAlwRiMuy62EXUNo8Sxgb5T2BHKhSt0uFLmx0OCTIECZS5qwaRz1IdolM4UneRA==}
 
   tldts@7.6.8:
     resolution: {integrity: sha512-ThrKz/7EJkhuYCHG89H9uWdrC22NGdmCVe741AiKpOTqVak56tpcx5U6GZGVS91tpOeuyNkrmlbuV5PumPgNdg==}
@@ -2423,11 +2423,11 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
 
-  tldts-core@7.6.8: {}
+  tldts-core@7.6.10: {}
 
   tldts@7.6.8:
     dependencies:
-      tldts-core: 7.6.8
+      tldts-core: 7.6.10
 
   tough-cookie@6.1.1:
     dependencies:
