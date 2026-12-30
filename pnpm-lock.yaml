@@ -26,7 +26,7 @@ importers:
         version: 2.6.10
       '@fontsource-variable/inter':
         specifier: ^6.0.0
-        version: 6.0.0
+        version: 6.0.1
       '@fontsource-variable/jetbrains-mono':
         specifier: ^6.0.0
         version: 6.0.0
@@ -312,8 +312,8 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@fontsource-variable/inter@6.0.0':
-    resolution: {integrity: sha512-sMmOXLk3u91uicB3uoUosbHxmCsVDkUmoLLWerjtW84E7GM7+l7UWnL88QpLGBu+Q+LSVGRUAke1POLzaTCFng==}
+  '@fontsource-variable/inter@6.0.1':
+    resolution: {integrity: sha512-VFakf7imBMTVCdtuReS2pq/Bg7oD+aN6iEl50LgA9Xtw8+IiI94JDRfTNhzbtSrOB5a30GddSB0xLOxqvaa8Hw==}
 
   '@fontsource-variable/jetbrains-mono@6.0.0':
     resolution: {integrity: sha512-AT+eaG6UbSPcSRfaavnNI7qQMYWUW8lZEOM88VXM5LnTjCyIcLEkQvq8SK2/tvMpSUnBB3m40Ac6WoqhVR4eXg==}
@@ -1544,7 +1544,7 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@fontsource-variable/inter@6.0.0': {}
+  '@fontsource-variable/inter@6.0.1': {}
 
   '@fontsource-variable/jetbrains-mono@6.0.0': {}
 
