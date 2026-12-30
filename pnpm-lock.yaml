@@ -29,7 +29,7 @@ importers:
         version: 6.0.0
       '@fontsource-variable/jetbrains-mono':
         specifier: ^6.0.0
-        version: 6.0.0
+        version: 6.0.1
       '@types/jsdom':
         specifier: ^30.0.0
         version: 30.0.0
@@ -315,8 +315,8 @@ packages:
   '@fontsource-variable/inter@6.0.0':
     resolution: {integrity: sha512-sMmOXLk3u91uicB3uoUosbHxmCsVDkUmoLLWerjtW84E7GM7+l7UWnL88QpLGBu+Q+LSVGRUAke1POLzaTCFng==}
 
-  '@fontsource-variable/jetbrains-mono@6.0.0':
-    resolution: {integrity: sha512-AT+eaG6UbSPcSRfaavnNI7qQMYWUW8lZEOM88VXM5LnTjCyIcLEkQvq8SK2/tvMpSUnBB3m40Ac6WoqhVR4eXg==}
+  '@fontsource-variable/jetbrains-mono@6.0.1':
+    resolution: {integrity: sha512-pEUszzkFWBr/FrxImOcZTdfCiTFD1iZZzgQUfz78UpTJdCBpvJvixxseHjzBzlwPRW31JtKlJ8xT7jCurnUqOg==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -1546,7 +1546,7 @@ snapshots:
 
   '@fontsource-variable/inter@6.0.0': {}
 
-  '@fontsource-variable/jetbrains-mono@6.0.0': {}
+  '@fontsource-variable/jetbrains-mono@6.0.1': {}
 
   '@iconify/types@2.0.0': {}
 
