@@ -16,7 +16,7 @@ importers:
         version: 31.3.0
       marked:
         specifier: ^18.0.11
-        version: 18.4.4
+        version: 18.4.5
       mermaid:
         specifier: ^12.3.0
         version: 12.4.1
@@ -1139,8 +1139,8 @@ packages:
     engines: {node: '>= 20'}
     hasBin: true
 
-  marked@18.4.4:
-    resolution: {integrity: sha512-ckL5Z3LCJOwBqkBvc8CyXeLTQEuudO3UPs7aqAt//ffRQX8vsX/T5aIHmyl4ppMXUwQbZCRzGCQVtlYRgPbGkA==}
+  marked@18.4.5:
+    resolution: {integrity: sha512-iabnNqolmUQPpe52I8bWvcPRrqf7Ytl5pxF1Yq3X0A1/+qiCQG0Oj4Pj63WwLuryY0E/Uc6hr852m0VfmKfjlA==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -2294,7 +2294,7 @@ snapshots:
 
   marked@16.4.2: {}
 
-  marked@18.4.4: {}
+  marked@18.4.5: {}
 
   mermaid@12.4.1:
     dependencies:
